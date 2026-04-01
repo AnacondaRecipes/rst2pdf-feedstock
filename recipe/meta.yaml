@@ -49,7 +49,11 @@ about:
   license_family: MIT
   license_file: LICENSE.txt
   summary: Convert reStructured Text to PDF via ReportLab.
-  doc_url: https://rst2pdf.org/static/manual.html
+  description: |
+    rst2pdf is a document processor that turns reStructuredText into PDF. It
+    uses ReportLab for layout and supports styles, images, syntax highlighting,
+    and many Docutils directives.
+  doc_url: https://rst2pdf.org
   dev_url: https://github.com/rst2pdf/rst2pdf
 
 extra:
